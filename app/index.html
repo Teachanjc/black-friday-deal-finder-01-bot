@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon: Black Friday deal finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+<div class="wrap">
+<p class="brand"><a href="#/">Bargain Beacon</a></p>
+<p class="tagline">Real Black Friday and Cyber Monday deals, checked price by price.</p>
+</div>
+</header>
+<div class="wrap">
+<section id="filters" class="filters" aria-label="Find a deal">
+<div class="filter-row">
+<label class="search-label">Search <input id="search" type="search" placeholder="Try AirPods, Dyson, TV, laptop" autocomplete="off"></label>
+<label>Store
+<select id="store">
+<option value="All">All stores</option>
+</select>
+</label>
+<label>Minimum discount
+<select id="min">
+<option value="0">Any discount</option>
+<option value="25">25% off or more</option>
+<option value="40">40% off or more</option>
+<option value="50">50% off or more</option>
+</select>
+</label>
+<label>Sort by
+<select id="sort">
+<option value="saving">Biggest % off first</option>
+<option value="dollars">Biggest $ saving first</option>
+<option value="price">Lowest price first</option>
+</select>
+</label>
+<label class="lows-label"><input id="lows" type="checkbox"> New lows only</label>
+</div>
+<div id="cats" class="cats" role="group" aria-label="Category"></div>
+</section>
+<main id="app"></main>
+<footer>
+<p>28 deals from Amazon, Best Buy, Walmart, Target, Costco and Disney+, each checked on 27 Nov 2026 and named with the source that showed its price. Prices move fast in Black Friday week: always confirm the price at the store before you buy. Sale prices are in US dollars.</p>
+<p>Every deal carries a verdict: <strong>New low</strong> means the lowest price we could find on record, <strong>Strong deal</strong> means a genuine cut worth buying, and <strong>Routine sale</strong> means a small cut you can skip unless you need it now.</p>
+</footer>
+</div>
+</body>
+</html>
